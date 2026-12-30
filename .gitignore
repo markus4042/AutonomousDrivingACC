@@ -1,0 +1,10 @@
+/.*/
+!/.github/
+/*_RE1_matlab.m
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+*.log
+*.asv
+*.autosave
+*.slxc
